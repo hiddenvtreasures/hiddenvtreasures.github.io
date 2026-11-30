@@ -100,7 +100,7 @@ a.card:hover { border-color: var(--gold-deep); }
 
 /* app page */
 .app-head { display: flex; gap: 20px; align-items: center; padding: 34px 0 10px; }
-.app-head img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+.app-head > img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
 .app-head h1 { margin: 0; font-size: clamp(1.7rem, 4.5vw, 2.3rem); line-height: 1.2; }
 .app-head p { margin: 4px 0 8px; color: var(--muted); }
 .app-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 20px; align-items: start; margin-top: 14px; }
@@ -300,3 +300,23 @@ a.card:hover { border-color: var(--gold-deep); }
 .am-video { max-width: min(88vw, 1600px); max-height: 76vh; border-radius: 8px; background: #000; }
 .am-play { fill: rgba(18,17,16,.7); stroke: var(--gold); stroke-width: 1; pointer-events: none; }
 .am-play-i { fill: var(--gold); pointer-events: none; }
+
+/* Google Play badges (Nov 30, 2026) */
+.store-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; align-items: center; }
+.store-badges a { display: block; line-height: 0; border-radius: 8px; transition: transform .15s, box-shadow .15s; }
+.store-badges a:hover, .store-badges a:focus-visible { transform: translateY(-1px); box-shadow: 0 0 0 2px var(--gold-deep); outline: none; }
+.store-badges img { height: 48px; width: auto; border-radius: 0; flex: none; }
+.store-badges.small { margin-top: 2px; }
+.store-badges.small img { height: 40px; }
+.app-card .top { text-decoration: none; color: var(--text); }
+.app-card .top:hover h3 { color: var(--gold); }
+.app-card:hover { border-color: var(--gold-deep); }
+.more-link { font-size: .9rem; text-decoration: none; margin-top: auto; }
+.tm-note { color: var(--muted); font-size: .75rem; opacity: .75; margin: 14px 0 0; }
+@media (max-width: 520px) {
+  .app-head { flex-direction: column; align-items: flex-start; gap: 12px; padding-top: 22px; }
+  .app-head > img { width: 72px; height: 72px; border-radius: 18px; }
+  .app-head .tag { white-space: nowrap; }
+  .store-badges { gap: 8px; }
+  .store-badges img { height: 44px; } .store-badges.small img { height: 38px; }
+}
